@@ -1,0 +1,11 @@
+name: 报告问题
+description: 描述实际遇到的问题
+title: "[问题] "
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 遇到了什么问题？
+      placeholder: 例如，打开项目后画布上没有显示已保存的图片。
+    validations:
+      required: true
