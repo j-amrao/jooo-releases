@@ -4,7 +4,7 @@ jooo 是用于 AI 创作的无限画布。这是 Windows 桌面版的官方下�
 
 ## 下载与更新
 
-前往 [Releases](https://github.com/j-amrao/jooo-releases/releases) 查看已发布的版本。首个公开版本正在准备中。发布后，每个版本的说明会列出可下载的安装版、便携版及校验信息。支持自动更新的安装版会从这里获取更新。
+[下载最新 Windows 版本](https://github.com/j-amrao/jooo-releases/releases/latest)。发布页提供安装版、便携版和 SHA-256 校验值。当前 Windows 版暂未签名，首次运行时系统可能显示“未知发布者”。安装版可从此处检查后续更新。
 
 ## 报告问题或提出需求
 
