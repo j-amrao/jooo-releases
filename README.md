@@ -4,7 +4,16 @@ jooo 是用于 AI 创作的无限画布。这是 Windows 桌面版的官方下�
 
 ## 下载与更新
 
-[下载最新 Windows 版本](https://github.com/j-amrao/jooo-releases/releases/latest)。发布页提供安装版、便携版和 SHA-256 校验值。当前 Windows 版暂未签名，首次运行时系统可能显示“未知发布者”。安装版可从此处检查后续更新。
+[最新版本](https://github.com/j-amrao/jooo-releases/releases/latest) · [1.0.7 更新说明和 SHA-256](https://github.com/j-amrao/jooo-releases/releases/tag/v1.0.7)
+
+| Windows x64 | 适用情况 |
+| --- | --- |
+| [下载安装版](https://github.com/j-amrao/jooo-releases/releases/download/v1.0.7/JOOO-Setup-1.0.7.exe) | 常规安装。已安装的用户可在「设置 → 关于」检查更新。 |
+| [下载便携版](https://github.com/j-amrao/jooo-releases/releases/download/v1.0.7/JOOO-portable-1.0.7.exe) | 免安装。1.0.6 及更早的便携用户请先退出旧程序，再手动下载替换。 |
+
+1.0.7 支持全景图循环平移、像素级融合以及导出到新图片节点，改善了大图画布的缩放和灯箱过渡。新版支持查看更新内容、断点续传和选择安装时机。
+
+升级前请保存画布并备份重要项目。Windows 程序暂未签名，系统可能提示未知发布者。请从此仓库下载并核对发布页中的 SHA-256。
 
 ## 报告问题或提出需求
 
